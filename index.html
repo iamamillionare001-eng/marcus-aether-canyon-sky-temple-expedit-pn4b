@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Aether Canyon: Sky-Temple Expedition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="canvas-container"><canvas id="gameCanvas"></canvas></div>
+  <div id="hud" class="hidden">
+    <div class="hud-top">
+      <div class="stat"><span class="stat-label">SCORE</span><span id="score" class="stat-value">0</span></div>
+      <div class="stat center"><span class="stat-label">HEALTH</span><span id="health" class="stat-value">100%</span></div>
+      <div class="stat right"><span class="stat-label">BEST</span><span id="best" class="stat-value">0</span></div>
+    </div>
+  </div>
+  <div id="menu" class="overlay">
+    <div class="panel">
+      <h1 class="title">Aether Canyon: Sky-Temple Expedition</h1>
+      <p class="subtitle">FOREST MISSION</p>
+      <p class="tagline">marcus build me a high-craft ancient canyon glider and sky-temple expedition game rendered on a full-screen 2D canvas. Set the world in a warm, sunlit sandstone canyon at golden hour with multi-layered red-rock mesa parallax, drifting cumulus clouds, golden sunbeams, swaying hanging vines, and ancient stone aqueducts. You pilot a wood-and-canvas aerodynamic ornithopter glider catching rising thermal updrafts, diving through canyon arches, and dodging rockfalls and territorial golden eagles to reach floating sky-monasteries. Include realistic lift, drag, stall, and dive-momentum flight physics, visible swirling thermal wind ribbons, ancient wind-chime rings that boost speed and refill glider durability, collectible sunstone shards that upgrade wingspan lift, rudder agility, and thermal radar at sky-docks, plus procedural acoustic wind-chime and rushing-air Web Audio sound effects. Create a blueprint first and tell me what game you'll build; once I approve, generate all source files, initialize a fresh GitHub repository, publish the site on Vercel, and return the live playable URL.</p>
+      <button id="startBtn" class="btn">▶ INITIATE</button>
+    </div>
+  </div>
+  <div id="gameover" class="overlay hidden">
+    <div class="panel">
+      <h2 class="go-title">MISSION COMPLETE</h2>
+      <div class="go-stats">
+        <div class="go-row"><span>Final Score</span><span id="finalScore">0</span></div>
+        <div class="go-row"><span>Best</span><span id="finalBest">0</span></div>
+      </div>
+      <button id="restartBtn" class="btn">↻ PLAY AGAIN</button>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
